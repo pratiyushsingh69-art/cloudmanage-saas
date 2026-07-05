@@ -1,0 +1,6 @@
+{
+  "name": "CloudManage - SaaS Dashboard",
+  "description": "Professional SaaS management dashboard for user metrics, revenue analytics, and system performance monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
